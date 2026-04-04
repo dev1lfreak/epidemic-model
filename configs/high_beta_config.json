@@ -1,0 +1,10 @@
+{    
+    "N": 500,
+    "m": 2,
+    "beta": 0.5,
+    "gamma": 0.05,
+    "I0": 10,
+    "max_steps": 100,
+    "vac_step": 8,
+    "vac_fraction": 0.1
+}
